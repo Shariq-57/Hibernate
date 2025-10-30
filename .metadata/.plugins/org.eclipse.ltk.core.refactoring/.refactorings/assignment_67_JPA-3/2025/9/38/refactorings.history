@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename resource &apos;assignment_67_JPA-3/src/main/java/resourses/META-INFF&apos; to &apos;META-INF&apos;" description="Rename resource &apos;META-INFF&apos;" flags="7" id="org.eclipse.ltk.core.refactoring.rename.resource" input="src/main/java/resourses/META-INFF" name="META-INF" stamp="1758191035846" updateReferences="true"/>
+</session>

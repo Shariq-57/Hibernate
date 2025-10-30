@@ -1,0 +1,133 @@
+1:56:18 Microsoft.Shutdown.OnWindowClosingPostClearBrowsingData_NoBrowsingDataCleared
+1:56:18 Microsoft.Shutdown.TabStripModel.CloseAllTabs
+1:56:18 Microsoft.Shutdown.TabStripModel.CloseTabs
+1:56:18 Microsoft.Shutdown.TabStripModel.CloseTabs_EdgeBeforeClosingAllTabs
+1:56:18 Microsoft.Shutdown.TabStripModel.InternalCloseTabsImpl
+1:56:18 Microsoft.Shutdown.TabStripModel.InternalCloseTabsImpl_TabClosable
+1:56:18 Microsoft.Shutdown.TabStripModel.InternalCloseTabsImpl_ClosingAll
+1:56:18 Microsoft.Shutdown.TabStripModel.CloseWebContentses
+1:56:18 Microsoft.Shutdown.TabStripModel.CloseWebContentses_FastShutdown
+1:56:18 Microsoft.Shutdown.TabStripModel.ShouldRunUnloadListenerBeforeClosing_false
+1:56:18 Tab39 RenderProcessGone
+1:56:18 Microsoft.UnloadController.ClearUnloadState
+1:56:18 Microsoft.Shutdown.TabStripModel.RunUnloadListenerBeforeClosing_false
+1:56:18 Microsoft.Shutdown.TabStripModel.InternalCloseTabsImpl_ClosedAll
+1:56:18 Microsoft.Shutdown.TabStripModel.SendDetachWebContentsNotifications
+1:56:18 Microsoft.UnloadController.ClearUnloadState
+1:56:18 Browser39 Close Tab39 at 0
+1:56:18 Tab39 WebContentsDestroyed
+1:56:18 Microsoft.UnloadController.TabStripEmpty
+1:56:18 Microsoft.UnloadController.IsUnclosableApp_IsNotWebApp
+1:56:18 Microsoft.UnloadController.HasCompletedUnloadProcessing_True
+1:56:18 Microsoft.Shutdown.OnWindowClosing
+1:56:18 Microsoft.UnloadController.IsUnclosableApp_IsNotWebApp
+1:56:18 Microsoft.UnloadController.HasCompletedUnloadProcessing_True
+1:56:18 Microsoft.Shutdown.OnWindowClosingPostClearBrowsingData_NoBrowsingDataCleared
+1:56:18 Widget Closed: BrowserFrame
+1:56:18 Microsoft.UnloadController.HasCompletedUnloadProcessing_True
+1:56:18 Microsoft.Shutdown.OnWindowClosing
+1:56:18 Microsoft.Shutdown.OnWindowClosing_DeleteScheduled
+1:56:18 Microsoft.Browser_Removed
+1:56:20 Tab38 StartNav634 #typed
+1:56:20 Tab38 FinishNav634
+1:56:20 Tab38 PageLoad
+1:56:31 Tab38 StartNav635 #typed
+1:56:31 Tab38 FinishNav635
+1:56:31 Tab38 PageLoad
+1:56:33 Tab38 StartNav636 #typed
+1:56:33 Tab38 FinishNav636
+1:56:33 Tab38 PageLoad
+1:56:34 Tab38 StartNav637 #typed
+1:56:34 Tab38 FinishNav637
+1:56:34 Tab38 PageLoad
+1:56:36 Tab38 StartNav638 #typed
+1:56:36 Tab38 FinishNav638
+1:56:36 Tab38 PageLoad
+1:56:41 Tab38 StartNav639 #typed
+1:56:41 Tab38 FinishNav639
+1:56:41 Tab38 PageLoad
+1:56:43 Tab38 StartNav640 #typed
+1:56:43 Tab38 FinishNav640
+1:56:43 Tab38 PageLoad
+1:56:44 Tab38 StartNav641 #typed
+1:56:44 Tab38 FinishNav641
+1:56:44 Tab38 PageLoad
+1:56:46 Tab38 StartNav642 #typed
+1:56:46 Tab38 FinishNav642
+1:56:46 Tab38 PageLoad
+1:56:46 Tab38 StartNav643 #typed
+1:56:46 Tab38 FinishNav643
+1:56:46 Tab38 PageLoad
+1:56:47 Tab38 StartNav644 #typed
+1:56:47 Tab38 FinishNav644
+1:56:47 Tab38 PageLoad
+1:56:49 Tab38 StartNav645 #typed
+1:56:49 Tab38 FinishNav645
+1:56:49 Tab38 PageLoad
+1:56:55 Tab38 StartNav646 #typed
+1:56:55 Tab38 FinishNav646
+1:56:55 Tab38 PageLoad
+1:57:03 Tab38 StartNav647 #typed
+1:57:03 Tab38 FinishNav647
+1:57:03 Tab38 PageLoad
+1:57:04 Tab38 StartNav648 #typed
+1:57:04 Tab38 FinishNav648
+1:57:04 Tab38 PageLoad
+1:57:06 Tab38 StartNav649 #typed
+1:57:06 Tab38 FinishNav649
+1:57:06 Tab38 PageLoad
+1:57:12 Tab38 StartNav650 #typed
+1:57:12 Tab38 FinishNav650
+1:57:12 Tab38 PageLoad
+1:57:12 Tab38 StartNav651 #typed
+1:57:12 Tab38 FinishNav651
+1:57:12 Tab38 PageLoad
+1:57:14 Tab38 StartNav652 #typed
+1:57:14 Tab38 FinishNav652
+1:57:14 Tab38 PageLoad
+1:57:20 Tab38 StartNav653 #typed
+1:57:20 Tab38 FinishNav653
+1:57:20 Tab38 PageLoad
+1:58:12 Tab1 StartNav654 #typed
+1:58:13 Tab1 FinishNav654
+1:58:13 Tab1 PageLoad
+1:58:14 Tab1 StartNav655 #typed
+1:58:14 Tab1 FinishNav655
+1:58:14 Tab1 PageLoad
+1:58:15 Tab1 StartNav656 #typed
+1:58:15 Tab1 FinishNav656
+1:58:15 Tab1 PageLoad
+1:58:24 Tab1 StartNav657 #typed
+1:58:24 Tab1 FinishNav657
+1:58:24 Tab1 PageLoad
+1:58:25 Tab1 StartNav658 #typed
+1:58:25 Tab1 FinishNav658
+1:58:25 Tab1 PageLoad
+1:58:29 Tab1 StartNav659 #typed
+1:58:29 Tab1 FinishNav659
+1:58:29 Tab1 PageLoad
+1:58:30 Tab1 StartNav660 #typed
+1:58:30 Tab1 FinishNav660
+1:58:30 Tab1 PageLoad
+1:58:31 Tab1 StartNav661 #typed
+1:58:31 Tab1 FinishNav661
+1:58:31 Tab1 PageLoad
+1:58:37 Tab1 StartNav662 #typed
+1:58:37 Tab1 FinishNav662
+1:58:37 Tab1 PageLoad
+2:02:59 Tab1 StartNav663 #typed
+2:02:59 Tab1 FinishNav663
+2:02:59 Tab1 PageLoad
+2:23:09 Tab1 StartNav664 #typed
+2:23:09 Tab1 FinishNav664
+2:23:09 Tab1 PageLoad
+3:33:43 Tab1 StartNav665 #typed
+3:33:43 Tab1 FinishNav665
+3:33:43 Tab1 PageLoad
+3:34:00 Tab1 StartNav666 #typed
+3:34:00 Tab1 FinishNav666
+3:34:00 Tab1 PageLoad
+3:36:38 Tab1 StartNav667 #typed
+3:36:39 Tab1 FinishNav667
+3:36:39 Tab1 PageLoad
+3:37:37 Microsoft.UnloadController.IsUnclosableApp_IsNotWebApp

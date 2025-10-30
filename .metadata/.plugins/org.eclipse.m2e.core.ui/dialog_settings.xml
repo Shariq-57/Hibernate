@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<section name="Workbench">
+	<section name="MavenProjectWizardLocationPage">
+		<list key="location">
+			<item value="K:\java with infobeans\hibernate\assignment_67_JPA"/>
+		</list>
+		<list key="projectNameTemplate">
+			<item value="[artifactId]"/>
+			<item value="[artifactId]-TRUNK"/>
+			<item value="[artifactId]-[version]"/>
+			<item value="[groupId].[artifactId]"/>
+			<item value="[groupId].[artifactId]-[version]"/>
+			<item value="[name]"/>
+		</list>
+	</section>
+	<section name="MavenProjectWizardArchetypePage">
+		<item key="catalog" value="internal"/>
+		<list key="projectNameTemplate">
+			<item value="[artifactId]"/>
+			<item value="[artifactId]-TRUNK"/>
+			<item value="[artifactId]-[version]"/>
+			<item value="[groupId].[artifactId]"/>
+			<item value="[groupId].[artifactId]-[version]"/>
+			<item value="[name]"/>
+		</list>
+	</section>
+	<section name="Maven2ProjectWizardArchifactPage">
+		<list key="package">
+			<item value="com.inforbeans.ManyToMany"/>
+			<item value="com.inforbeans.assignment_68_jpql_2"/>
+			<item value="com.inforbeans.assignment_68_jpql_1"/>
+			<item value="com.inforbeans.Student"/>
+			<item value="com.inforbeans.assignment_67_JPA_3"/>
+			<item value="com.inforbeans.assignment_67_JPA_2"/>
+			<item value="com.inforbeans.assignment_67_JPA"/>
+			<item value="com.inforbeans.assignment_66_ques_3"/>
+			<item value="com.inforbeans.assignment_66_ques_1"/>
+			<item value="com.inforbeans.assignment_65_ques_2"/>
+			<item value="com.inforbeans.Assignment_65_ques_1"/>
+			<item value="com.inforbeans.assignment_65"/>
+			<item value="com.inforbeans.assignment_64_ques_2"/>
+			<item value="com.inforbeans.assignment_64"/>
+			<item value="com.inforbeans.association"/>
+		</list>
+		<list key="groupId">
+			<item value="com.inforbeans"/>
+		</list>
+		<list key="artifactId">
+			<item value="ManyToMany"/>
+			<item value="assignment_68_jpql_2"/>
+			<item value="assignment_68_jpql_1"/>
+			<item value="Student"/>
+			<item value="assignment_67_JPA-3"/>
+			<item value="assignment_67_JPA-2"/>
+			<item value="assignment_67_JPA"/>
+			<item value="assignment_66_ques-3"/>
+			<item value="assignment_66_ques-1"/>
+			<item value="assignment_65_ques-2"/>
+			<item value="Assignment_65_ques-1"/>
+			<item value="assignment_65"/>
+			<item value="assignment_64_ques-2"/>
+			<item value="assignment_64"/>
+			<item value="association"/>
+		</list>
+		<list key="projectNameTemplate">
+			<item value="[artifactId]"/>
+			<item value="[artifactId]-TRUNK"/>
+			<item value="[artifactId]-[version]"/>
+			<item value="[groupId].[artifactId]"/>
+			<item value="[groupId].[artifactId]-[version]"/>
+			<item value="[name]"/>
+		</list>
+		<list key="version">
+			<item value="0.0.1-SNAPSHOT"/>
+		</list>
+	</section>
+	<section name="MavenProjectWizardArtifactPage">
+		<list key="groupId">
+		</list>
+		<list key="name">
+		</list>
+		<list key="artifactId">
+		</list>
+		<list key="projectNameTemplate">
+			<item value="[artifactId]"/>
+			<item value="[artifactId]-TRUNK"/>
+			<item value="[artifactId]-[version]"/>
+			<item value="[groupId].[artifactId]"/>
+			<item value="[groupId].[artifactId]-[version]"/>
+			<item value="[name]"/>
+		</list>
+		<list key="version">
+			<item value="0.0.1-SNAPSHOT"/>
+		</list>
+	</section>
+	<section name="org.eclipse.m2e.core.pom.overview">
+	</section>
+	<section name="org.eclipse.m2e.core.pom.dependencies">
+	</section>
+	<section name="MavenProjectImportWizardPage">
+		<list key="rootDirectory">
+			<item value="K:\java with infobeans\hibernate\assignment_60_ques_2"/>
+		</list>
+		<list key="projectNameTemplate">
+			<item value="[artifactId]"/>
+			<item value="[artifactId]-TRUNK"/>
+			<item value="[artifactId]-[version]"/>
+			<item value="[groupId].[artifactId]"/>
+			<item value="[groupId].[artifactId]-[version]"/>
+			<item value="[name]"/>
+		</list>
+	</section>
+</section>
